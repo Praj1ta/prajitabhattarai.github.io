@@ -12,9 +12,9 @@ const skills = [
 const Skill = () => (
   <section
     id="skill"
-    className="px-6 md:px-12 lg:px-[100px] bg-gradient-to-r from-gray-200 via-gray-300 to-gray-400 min-h-screen py-16 rounded-xl"
+    className="px-6 md:px-12 lg:px-[100px] bg-gradient-to-r from-gray-200 via-gray-300 to-gray-400 py-16 md:py-20 rounded-xl"
   >
-    <p className="text-center text-4xl md:text-6xl font-semibold text-gray-800 mb-16">
+    <p className="text-center text-4xl md:text-6xl font-semibold text-gray-800 mb-12">
       Skills
     </p>
 

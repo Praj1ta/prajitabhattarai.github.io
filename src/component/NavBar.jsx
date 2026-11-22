@@ -1,7 +1,6 @@
 import { useState } from "react";
 
 const links = [
-  { href: "#home", label: "Home" },
   { href: "#about", label: "About Me" },
   { href: "#skill", label: "Skill" },
   { href: "#projects", label: "Projects" },
@@ -12,11 +11,17 @@ const NavBar = () => {
   const [open, setOpen] = useState(false);
 
   return (
-<nav className="sticky top-0 z-50 shadow-md bg-gradient-to-r from-gray-200 via-gray-300 to-gray-400 w-full">      <div className="flex justify-between items-center px-6 md:px-20 py-4">
-        {/* Logo */}
-        <p className="text-xl font-bold text-gray-800">
+    <nav className="sticky top-0 z-50 shadow-md bg-gradient-to-r from-gray-200 via-gray-300 to-gray-400 w-full">
+      <div className="flex justify-between items-center px-6 md:px-20 py-4">
+        {/* Logo: click to go to the home section */}
+        <a
+          href="#home"
+          onClick={() => setOpen(false)}
+          aria-label="Go to home"
+          className="text-xl font-bold text-gray-800 hover:text-red-700 transition duration-200"
+        >
           <span className="text-4xl">P</span>rajita
-        </p>
+        </a>
 
         {/* Desktop menu */}
         <ul className="hidden md:flex space-x-6 font-medium text-gray-700">

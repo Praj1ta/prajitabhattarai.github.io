@@ -37,13 +37,13 @@ const projects = [
 const Projects = () => (
   <section
     id="projects"
-    className="px-6 md:px-12 lg:px-[100px] bg-gradient-to-r from-gray-200 via-gray-300 to-gray-400 min-h-screen md:p-16"
+    className="px-6 md:px-12 lg:px-[100px] bg-gradient-to-r from-gray-200 via-gray-300 to-gray-400 py-16 md:py-20"
   >
     <p className="text-center text-4xl md:text-6xl font-semibold text-gray-800 mb-12">
       My Projects
     </p>
 
-    <div className="grid gap-8 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 mt-16 pb-12">
+    <div className="grid gap-8 md:grid-cols-3 sm:grid-cols-2 grid-cols-1">
       {projects.map((project) => (
         <div
           key={project.id}

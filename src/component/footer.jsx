@@ -5,7 +5,7 @@ const Footer = () => (
     <div className="flex p-5 justify-center">
       <div className="flex justify-center space-x-6 pt-3 text-gray-800 text-xl">
         <a
-          href="https://www.linkedin.com/in/Prajita Bhattarai"
+          href="https://www.linkedin.com/in/prajita-bhattarai-08b000321/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"

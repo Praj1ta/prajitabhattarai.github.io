@@ -2,3 +2,25 @@
 html {
   scroll-behavior: smooth;
 }
+/* Typewriter cursor */
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  50.01%, 100% { opacity: 0; }
+}
+.typing-cursor {
+  margin-left: 2px;
+  animation: blink 1s step-end infinite;
+}
+
+/* Gentle floating photo */
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.float-slow {
+  animation: float-y 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-slow, .typing-cursor { animation: none; }
+}
