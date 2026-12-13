@@ -7,7 +7,7 @@ import Connect from './component/connect.jsx'
 import Projects from './component/Projects.jsx'
 import Education from './component/education.jsx'
 import Footer from './component/footer.jsx'
-import Testimonials from './component/testimonials.jsx'
+// import Testimonials from './component/testimonials.jsx'
 
 function App() {
   return (
@@ -18,7 +18,7 @@ function App() {
       <Skill />
       <Projects />
       <Education />
-      <Testimonials />
+      {/* <Testimonials /> */}
       <Connect />
       <Footer />
     </>
